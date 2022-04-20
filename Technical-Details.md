@@ -33,7 +33,7 @@ PcodeVisitor basically describes operational semantics for Pcodes except for flo
 
 Finally, the informal diagrammatic description is shown in the figure below:
 
-![](https://github.com/zyq8709/BinAbsInspector/blob/main/doc/pic.png)
+![](https://github.com/zyq8709/BinAbsInspector/raw/main/doc/pic.png)
 
 [1] Gogul Balakrishnan and Thomas Reps. 2010. WYSINWYX: What you see is not what you eXecute. ACM Trans. Program. Lang. Syst. 32, 6, Article 23 (August 2010), 84 pages.
 
