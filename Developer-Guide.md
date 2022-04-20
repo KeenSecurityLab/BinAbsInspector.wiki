@@ -1,4 +1,3 @@
-# Developer Guide
 ## Development Environment Setup
 We use Gradle to manage dependencies and test tasks. You can use IntelliJ IDEA or Eclipse for development.
 + Install Java
