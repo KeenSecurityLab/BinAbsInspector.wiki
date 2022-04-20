@@ -1,8 +1,8 @@
 Welcome to the BinAbsInspector wiki!
 
 
-* [What is BinAbsInspector? How do we use it?](https://github.com/zyq8709/BinAbsInspector/wiki/Introduction-&-Usage)
+* [What is BinAbsInspector? How do we use it?](https://github.com/KeenSecurityLab/BinAbsInspector/wiki/Introduction-&-Usage)
 
-* [Technical Details of BinAbsInspector](https://github.com/zyq8709/BinAbsInspector/wiki/Technical-Details)
+* [Technical Details of BinAbsInspector](https://github.com/KeenSecurityLab/BinAbsInspector/wiki/Technical-Details)
 
-* [Develop Your Own Checkers](https://github.com/zyq8709/BinAbsInspector/wiki/Developer-Guide)
+* [Develop Your Own Checkers](https://github.com/KeenSecurityLab/BinAbsInspector/wiki/Developer-Guide)
