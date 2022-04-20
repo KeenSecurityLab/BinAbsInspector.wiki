@@ -1,1 +1,8 @@
 Welcome to the BinAbsInspector wiki!
+
+
+* [What is BinAbsInspector? How do we use it?](https://github.com/zyq8709/BinAbsInspector/wiki/Introduction-&-Usage)
+
+* [Technical Details of BinAbsInspector](https://github.com/zyq8709/BinAbsInspector/wiki/Technical-Details)
+
+* [Develop Your Own Checkers](https://github.com/zyq8709/BinAbsInspector/wiki/Developer-Guide)
